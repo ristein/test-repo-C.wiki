@@ -6,5 +6,5 @@
 ### Gruppenmitglieder
 [Ismail Mavigök]  
 [Vorname Name]  
-[Vorname Name]  
+[Richard Steinbock]  
 [Vorname Name]  
