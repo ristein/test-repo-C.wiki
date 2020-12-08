@@ -4,7 +4,7 @@
 [Hier soll eine Kurzbeschreibung des Projekts erfolgen.]
 
 ### Gruppenmitglieder
-[Vorname Name]  
+[Ismail Mavigök]  
 [Vorname Name]  
 [Vorname Name]  
 [Vorname Name]  
