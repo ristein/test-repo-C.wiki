@@ -1,1 +1,10 @@
-Welcome to the test-repo-C wiki!
+# [Projektname]
+
+### Kurzbeschreibung des Projekts
+[Hier soll eine Kurzbeschreibung des Projekts erfolgen.]
+
+### Gruppenmitglieder
+[Vorname Name]  
+[Vorname Name]  
+[Vorname Name]  
+[Vorname Name]  
