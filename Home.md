@@ -5,6 +5,6 @@
 
 ### Gruppenmitglieder
 [Vorname Name]  
-[Vorname Name]  
+[Hassanko Youssef]  
 [Vorname Name]  
 [Vorname Name]  
