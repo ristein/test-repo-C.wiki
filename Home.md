@@ -6,5 +6,5 @@
 ### Gruppenmitglieder
 [Ismail Mavigök]  
 [Hassanko Youssef]  
-[Richard Steinbock]  
+Richard Steinbock  
 [Vorname Name]  
