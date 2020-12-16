@@ -9,16 +9,16 @@
 * Z1.3: [...]
 * Z1.4: [...]
 
-## User Story 2 ([Vorname Nachname])
+## User Story 2 ([Hassan Youssef])
 
-[Als `[Rolle]` möchte ich `[eine Aktion]` ausführen, weil sie `[diesen Nutzen]` bringt.]
+[Als `[Benachrichtigung]` möchte ich `[Der aktuelle Zustand des Kühlschrankes]` ausführen, weil sie `[diesen Nutzen]` bringt.]
 
 ### Zielkriterien
 
-* Z2.1: [...]
-* Z2.2: [...]
-* Z2.3: [...]
-* Z2.4: [...]
+* Z2.1: [Eine Nachricht senden:Wie viele Bier Flaschen im Kühlschrank stehen?]
+* Z2.2: [Nachricht: jetzt wurde eine Flasche genommen!! ]
+* Z2.3: [Nachricht: Kühlschrank ist Leer !!!! Bitte Bier kaufen!!]
+* Z2.4: [Nachricht: Bier Flaschen wurden im Kühlschrank gestellt!! Lecker!!]
 
 ## User Story 3 ([Vorname Nachname])
 
