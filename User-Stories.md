@@ -50,13 +50,18 @@ Als Verkäufer möchte ich eine Aufstellung der Kosten pro Person erhalten, weil
 * Z3.10.3: Aufzufüllendes wird Angestellten angezeigt
 * Z3.10.4: Getränketemperatur wird angezeigt
 
-## User Story 4 ([Vorname Nachname])
+## User Story 4 ([Ismail Mavigök])
 
-[Als `[Rolle]` möchte ich `[eine Aktion]` ausführen, weil sie `[diesen Nutzen]` bringt.]
 
-### Zielkriterien
 
-* Z4.1: [...]
-* Z4.2: [...]
-* Z4.3: [...]
-* Z4.4: [...]
+User-Story:
+Ich möchte ein Pogramm in Arduino, welches mithilfe verschieden farbiger LEDs anzeigt wie der stand meines Biervorrads ist.
+Wenn ich (maximal viele) Bierflaschen noch im Kühlschrank habe leuchtet die LED grün, bei circa (50%) leuchtet die LED gelb und wenn(keine) Bierflaschen mehr vorhanden sind leuchtet die LED rot. 
+
+Zielkriterien:
+* Z1.1: (Bierstand mit einer Taste anzeigen lassen)
+* Z1.2: (LED leuchtet grün bei X Bierflaschen)
+* Z1.3: (LED leuchtet gelb bei Y Bierflaschen)
+* Z1.4: (LED leuchtet rot bei Z Bierflaschen)
+
+
