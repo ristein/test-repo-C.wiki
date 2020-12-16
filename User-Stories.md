@@ -20,16 +20,35 @@
 * Z2.3: [Nachricht: Kühlschrank ist Leer !!!! Bitte Bier kaufen!!]
 * Z2.4: [Nachricht: Bier Flaschen wurden im Kühlschrank gestellt!! Lecker!!]
 
-## User Story 3 ([Vorname Nachname])
+## User Story 3 (Richard Steinbock)
 
-[Als `[Rolle]` möchte ich `[eine Aktion]` ausführen, weil sie `[diesen Nutzen]` bringt.]
+Als Durstiger möchte ich ein Getränk entnehmen, ohne dieses aufschreiben oder bezahlen zu müssen, weil dies komfortabel ist.
+Als Durstiger möchte ich eine ansprechende Beleuchtung beim Entnehmen eines Getränkes bekommen, weil sie ansprechend und Licht ist.
+Als Angestellter möchte ich eine übersicht, welche Getränke nachgefüllt werden müssen, um die Zeit des Nachsehens zu sparen.
+Als Verkäufer möchte ich eine Aufstellung der Kosten pro Person erhalten, weil diese bezahlt werden müssen.
 
 ### Zielkriterien
 
-* Z3.1: [...]
-* Z3.2: [...]
-* Z3.3: [...]
-* Z3.4: [...]
+* Z3.1: Entnehmende Person wird erkannt.
+* Z3.2.1: Sensoren funktionieren: Fingerabdrucksensor
+* Z3.2: Entnahme wird erkannt.
+* Z3.2.1: Sensoren funktionieren: Helligkeit, Abstand, Gewicht, ...
+* Z3.3: Anzahl entnommener Getränke wird erkannt.
+* Z3.3.1: Sensoren funktionieren: Abstand, Gewicht, ...
+* Z3.4: Anzahl verbleibender Getränke wird ermittelt.
+* Z3.4.1: Speicherung und Verrechnung von Daten beim Entnehmen
+* Z3.5: Übermittlung von Daten möglich.
+* Z3.5.1: Wlan-Verbindung
+* Z3.5.2: Email-Verbindung oder Website o.ä.
+* Z3.6: Speicherung und/oder Übermittlung der entnommenen Getränke pro Person.
+* Z3.7: Übermittlung der nachzufüllenden Getränke.
+* Z3.8: LEDs oder LED-Streifen funktionieren
+* Z3.9: Animationen/Lichtspiele funtkionieren
+* Z3.10: Auf Display werden Infos angezeigt
+* Z3.10.1: Display funktioniert
+* Z3.10.2: Kontostand wird Durstigen angezeigt
+* Z3.10.3: Aufzufüllendes wird Angestellten angezeigt
+* Z3.10.4: Getränketemperatur wird angezeigt
 
 ## User Story 4 ([Vorname Nachname])
 
